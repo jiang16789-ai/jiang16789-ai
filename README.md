@@ -1,4 +1,4 @@
-# Jiang Chunjiang
+# 春江
 
 I build AI agent workflows and apply machine learning to real-world business and research problems. My background is in business operations and strategy; my focus is on evidence, reproducibility, and accountable decisions.
 
